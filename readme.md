@@ -1,18 +1,18 @@
-# ⚡ Gabriel Echegollén Bobadilla ⚡
-### Site Reliability Engineer | Java Infrastructure & Cloud Specialist 🚀
+# Gabriel Echegollén Bobadilla
+### Site Reliability Engineer · Senior Application Support · DevOps & Cloud
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Site+Reliability+Engineer;Kubernetes+%C2%B7+AWS+%C2%B7+Observability;Automating+toil%2C+one+script+at+a+time" alt="Site Reliability Engineer · Kubernetes · AWS · Observability">
 </p>
 
 ## 👨‍💻 About Me
-I am a **Strategic Trilingual SRE** with 20+ years of expertise in mission-critical enterprise ecosystems. Specialized in **Atlassian Cloud** and **Java-based architectures**, I drive system reliability through proactive observability, automation of operational toil, and high-tier infrastructure tuning.
+I'm a **trilingual Site Reliability Engineer** with 20+ years in mission-critical enterprise systems. My background in **Senior Application Support (Premier/L2)** means I know what an outage looks like from the customer's side, and I use that to build more reliable systems through **observability**, **automation of operational toil** and **infrastructure tuning** across **enterprise SaaS and Java-based platforms**.
 
 * 🌍 **Location:** Zapopan, Jalisco, Mexico.
 * 🗣️ **Languages:** Spanish (Native), English (Advanced/Professional), Portuguese (Intermediate).
 * 🛡️ **Philosophy:** Reduction of technical debt, error budgets, and blameless post-mortems.
 
-## 🌱 Currently Learning
+## 🌱 Currently Building expertise in
 * ☸️ **[DevOps with Kubernetes](https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes-2026)** — University of Helsinki (official university course) · [see my exercises](https://github.com/GEB1303/KubernetesSubmissions)
 * ☁️ **AWS** — Solutions Architect Associate & Cloud Practitioner
 
