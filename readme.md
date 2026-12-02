@@ -1,16 +1,30 @@
 # ⚡ Gabriel Echegollén Bobadilla ⚡
 ### Site Reliability Engineer | Java Infrastructure & Cloud Specialist 🚀
+
 <p align="center">
-  <img src="https://media.giphy.com/media/l5VXVpoyXFBZvyeWXl/giphy.gif" width="300" alt="Nicki Post SRE GIF">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Site+Reliability+Engineer;Kubernetes+%C2%B7+AWS+%C2%B7+Observability;Automating+toil%2C+one+script+at+a+time" alt="Site Reliability Engineer · Kubernetes · AWS · Observability">
 </p>
 
-
 ## 👨‍💻 About Me
-I am a **Strategic Trilingual SRE** with 20+ years of expertise in mission-critical enterprise ecosystems. Specialized in **Atlassian Cloud** and **Java-based architectures**, I drive system reliability through proactive observability, automation of operational toil, and high-tier infrastructure tuning
+I am a **Strategic Trilingual SRE** with 20+ years of expertise in mission-critical enterprise ecosystems. Specialized in **Atlassian Cloud** and **Java-based architectures**, I drive system reliability through proactive observability, automation of operational toil, and high-tier infrastructure tuning.
 
 * 🌍 **Location:** Zapopan, Jalisco, Mexico.
 * 🗣️ **Languages:** Spanish (Native), English (Advanced/Professional), Portuguese (Intermediate).
-* 🛡️ **Philosophy:** Reduction of technical debt, error budgets, and blameless post-mortems
+* 🛡️ **Philosophy:** Reduction of technical debt, error budgets, and blameless post-mortems.
+
+## 🌱 Currently Learning
+* ☸️ **[DevOps with Kubernetes](https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes-2026)** — University of Helsinki (official university course) · [see my exercises](https://github.com/GEB1303/KubernetesSubmissions)
+* ☁️ **AWS** — Solutions Architect Associate & Cloud Practitioner
+
+---
+
+## 🧪 Featured Projects
+
+| Project | What it shows |
+|---------|---------------|
+| ☸️ [**KubernetesSubmissions**](https://github.com/GEB1303/KubernetesSubmissions) | Docker images, multi-node k3d cluster, Deployments, Services and Ingress routing |
+| 🔧 [**ansible-rhel-lab**](https://github.com/GEB1303/ansible-rhel-lab) | Ansible managing a RHEL 9 node: idempotency, handlers, templates, roles and Git-based rollback |
+| 🧩 [**Hushapp**](https://github.com/GEB1303/Hushapp) | Chrome extension (JavaScript) to blur or hide messages from specific members in WhatsApp Web groups |
 
 ---
 
@@ -22,6 +36,14 @@ I am a **Strategic Trilingual SRE** with 20+ years of expertise in mission-criti
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Ansible-%23EE0000.svg?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible">
   <img src="https://img.shields.io/badge/Shell_Script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash">
+</p>
+
+### 📦 Containers & DevOps
+<p align="left">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
 ### 📊 Observability & Monitoring
@@ -69,9 +91,9 @@ I am a **Strategic Trilingual SRE** with 20+ years of expertise in mission-criti
 ---
 
 ## 🎓 Education & Certifications
-* **Bachelor's in Computer Systems Engineering** | UNIVA. 
+* **Bachelor's in Computer Systems Engineering** | UNIVA.
 * **Certifications:** ITIL v4 Foundation, Scrum Foundation, CSM Training.
-* **In Progress:** AWS Solutions Architect Associate & Cloud Practitioner.
+* **In Progress:** AWS Solutions Architect Associate & Cloud Practitioner · DevOps with Kubernetes (University of Helsinki).
 
 ---
 
@@ -81,5 +103,5 @@ I am a **Strategic Trilingual SRE** with 20+ years of expertise in mission-criti
 
 ---
 <p align="center">
-  <i>"Optimizing mission-critical ecosystems through automation and high-tier infrastructure tuning."</i> [cite: 5, 6]
+  <i>"Optimizing mission-critical ecosystems through automation and high-tier infrastructure tuning."</i>
 </p>
